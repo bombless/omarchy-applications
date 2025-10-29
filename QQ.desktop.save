@@ -1,0 +1,7 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=QQ
+Exec=/home/bombless/v2rayN-linux-64/v2rayN
+Icon=./squashfs-root/usr/share/icons/hicolor/512x512/apps/qq.png
+Terminal=false

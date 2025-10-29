@@ -1,0 +1,7 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WeChat
+Exec=/home/bombless/Desktop/WeChatLinux_x86_64.AppImage
+Icon=/home/bombless/w/squashfs-root/wechat.png
+Terminal=false

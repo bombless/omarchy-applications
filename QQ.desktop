@@ -1,0 +1,7 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=QQ
+Exec=/home/bombless/Desktop/QQ_3.2.20_251023_x86_64_01.AppImage
+Icon=/home/bombless/q/squashfs-root/usr/share/icons/hicolor/512x512/apps/qq.png
+Terminal=false
